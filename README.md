@@ -23,6 +23,16 @@ Plataforma web interna em **produção** na Fundação Pró-Tocantins. Ela conce
 | **Integração** | API autenticada que recebe os registros de recebimento do sistema de almoxarifado |
 | **App Android** | Uso em campo pelos motoristas e fiscais (APK assinado e distribuído pelo próprio sistema) |
 
+### 📱 App Android (Kotlin + Jetpack Compose)
+
+- **Levantamento patrimonial em campo:** campanhas, guia por unidade e local com progresso, checklist (OK, avaria, não localizado) e foto pela câmera, comprimida antes do envio
+- **Localizar bem** pelo tombo ou pela leitura do código de barras ou QR da plaqueta
+- **Modo offline:** sem rede, as conferências ficam numa fila no aparelho (com foto) e são enviadas sozinhas quando a conexão volta
+- Frota e diárias espelhando o portal: nota fiscal por foto, cautelas com termo em PDF e ações por perfil
+- A navegação muda conforme o perfil (motorista, gerente, presidente, financeiro, admin)
+- Credenciais em `EncryptedSharedPreferences` e HTTPS obrigatório fora do ambiente de desenvolvimento
+- Retrofit/OkHttp, kotlinx.serialization e MVVM com ViewModels
+
 ---
 
 ## 🏗️ Arquitetura
